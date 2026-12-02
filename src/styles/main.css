@@ -1,0 +1,70 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Unbounded", sans-serif;
+  background: #ffffff;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/Unbounded-ExtraLight.ttf") format("truetype");
+  font-weight: 200;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/Unbounded-Light.ttf") format("truetype");
+  font-weight: 300;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/Unbounded-Medium.ttf") format("truetype");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/Unbounded-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Unbounded";
+  src: url("../assets/fonts/Unbounded-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+}
+
+@font-face {
+  font-family: "NAMU";
+  src:
+    url("../assets/fonts/NAMU-1400.woff2") format("woff2"),
+    url("../assets/fonts/NAMU-1400.woff") format("woff"),
+    url("../assets/fonts/NAMU-1400.ttf") format("truetype"),
+    url("../assets/fonts/NAMU-1400.otf") format("opentype");
+  font-weight: 100;
+  font-display: swap;
+}
