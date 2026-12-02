@@ -3,22 +3,22 @@
   <section class="hero">
     <div class="hero-content">
 
-      <nav class="hero-nav" data-aos="fade-down">
+      <nav class="hero-nav">
         <a href="#about">about</a>
         <a href="/collection">the collection</a>
       </nav>
 
       <div class="hero-text">
-        <h1 class="namu" data-aos="fade-up" data-aos-delay="200">
+        <h1 class="namu">
           surreal 1982
         </h1>
 
-        <p class="light" data-aos="fade-up" data-aos-delay="400">
+        <p class="light">
           серія колажів про Дніпро
         </p>
       </div>
 
-      <div class="hero-logo" data-aos="zoom-in" data-aos-delay="600">
+      <div class="hero-logo">
         <img
           src="../assets/images/nikonova.png"
           alt="Nikonova"

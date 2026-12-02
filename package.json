@@ -13,7 +13,6 @@
     "vue": "^3.5.46"
   },
   "devDependencies": {
-    "@types/aos": "^3.0.8",
     "@types/node": "^26.6.6",
     "@vitejs/plugin-vue": "^6.0.11",
     "@vue/tsconfig": "^0.9.1",
