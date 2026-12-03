@@ -2,7 +2,7 @@
   <div class="about-block about-block--philosophy">
 
     <div class="block-image">
-      <img src="../assets/images/photo_2026-08-27_18-51-52.png" alt="Колаж із серії Surreal 1982" />
+      <img src="../assets/images/photo_2026-08-27_18-51-52.webp" alt="Колаж із серії Surreal 1982" />
     </div>
 
     <div class="about-block--text">

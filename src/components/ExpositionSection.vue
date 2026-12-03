@@ -3,7 +3,7 @@
 
     <div class="block-image">
       <img
-        src="../assets/images/IMG_1320.png"
+        src="../assets/images/IMG_1320.webp"
         alt="Експозиція колажів Surreal 1982"
       />
     </div>

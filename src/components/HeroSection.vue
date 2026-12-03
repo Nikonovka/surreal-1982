@@ -31,7 +31,7 @@ function scrollToAbout() {
       </div>
 
       <div class="hero-logo">
-        <img src="../assets/images/nikonova.png" alt="Nikonova" />
+        <img src="../assets/images/nikonova.webp" alt="Nikonova" />
       </div>
 
     </div>
@@ -44,7 +44,7 @@ function scrollToAbout() {
   min-height: 100vh;
   min-height: 100dvh;
 
-  background-image: url("../assets/images/hero_bg.png");
+  background-image: url("../assets/images/hero_bg.webp");
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

@@ -13,7 +13,7 @@
     </div>
 
     <div class="block-image">
-      <img src="../assets/images/IMG_3946.png" alt="Колаж Surreal 1982" />
+      <img src="../assets/images/IMG_3946.webp" alt="Колаж Surreal 1982" />
     </div>
 
   </div>

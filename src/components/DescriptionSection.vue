@@ -2,7 +2,7 @@
   <div class="about-block about-block--description">
 
     <div class="block-image">
-      <img src="../assets/images/IMG_1312.png" alt="Колаж із серії Surreal 1982" />
+      <img src="../assets/images/IMG_1312.webp" alt="Колаж із серії Surreal 1982" />
     </div>
 
     <div class="about-block--text">

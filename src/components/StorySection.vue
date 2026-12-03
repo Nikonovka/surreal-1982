@@ -21,7 +21,7 @@
 
     <div class="block-image">
       <img
-        src="../assets/images/IMG_1313.png"
+        src="../assets/images/IMG_1313.webp"
         alt="Колаж із серії Surreal Дніпро"
       />
     </div>
