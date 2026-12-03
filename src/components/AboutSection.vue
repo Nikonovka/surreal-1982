@@ -1,4 +1,3 @@
-
 <script setup lang="ts">
 import IntroSection from './IntroSection.vue'
 import StorySection from './StorySection.vue'
@@ -8,11 +7,11 @@ import ExpositionSection from './ExpositionSection.vue'
 </script>
 
 <template>
-<section id="about" class="about">
-  <IntroSection />
-  <StorySection />
-  <PhilosophySection />
-  <DescriptionSection />
-  <ExpositionSection />
-</section>
+  <section id="about" class="about">
+    <IntroSection />
+    <StorySection />
+    <PhilosophySection />
+    <DescriptionSection />
+    <ExpositionSection />
+  </section>
 </template>

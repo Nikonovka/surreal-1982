@@ -1,11 +1,23 @@
+<script setup lang="ts">
+function scrollToAbout() {
+  document.getElementById('about')?.scrollIntoView({
+    behavior: 'smooth',
+  })
+}
+</script>
 
 <template>
   <section class="hero">
     <div class="hero-content">
 
       <nav class="hero-nav">
-        <a href="#about">about</a>
-        <a href="/collection">the collection</a>
+        <a href="#" @click.prevent="scrollToAbout">
+          про проєкт
+        </a>
+
+        <RouterLink :to="{ name: 'collection' }">
+          колекція
+        </RouterLink>
       </nav>
 
       <div class="hero-text">
@@ -19,10 +31,7 @@
       </div>
 
       <div class="hero-logo">
-        <img
-          src="../assets/images/nikonova.png"
-          alt="Nikonova"
-        />
+        <img src="../assets/images/nikonova.png" alt="Nikonova" />
       </div>
 
     </div>
