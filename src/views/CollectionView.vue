@@ -35,6 +35,6 @@ const collages = collagesData as Collage[]
 .collages-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px 19px;
+  gap: 80px 18px;
 }
 </style>
