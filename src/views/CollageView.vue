@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, watch } from 'vue'
 import collagesData from '../data/collages.json'
 import type { Collage } from '../types/collage'
 
@@ -33,6 +33,25 @@ const nextSlug = computed(() =>
 )
 
 const baseUrl = import.meta.env.BASE_URL
+watch(
+    () => props.slug,
+    (slug) => {
+        const index = collages.findIndex(item => item.slug === slug)
+
+        const imagesToPreload = [
+            collages[index - 1],
+            collages[index + 1],
+        ]
+
+        imagesToPreload.forEach((item) => {
+            if (!item) return
+
+            const image = new Image()
+            image.src = `${baseUrl}${item.detailImage}`
+        })
+    },
+    { immediate: true }
+)
 
 const telegramUrl = computed(() =>
     collage.value ? generateTelegramUrl(collage.value.title) : ''
