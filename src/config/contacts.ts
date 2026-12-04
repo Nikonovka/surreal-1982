@@ -1,1 +1,1 @@
-export const TELEGRAM_USERNAME = 'rokhlik'
+export const INSTAGRAM_USERNAME = 'rosslisogor'
