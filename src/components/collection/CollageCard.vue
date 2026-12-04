@@ -9,51 +9,46 @@ const baseUrl = import.meta.env.BASE_URL
 </script>
 
 <template>
-    <div class="collage">
-
+    <RouterLink class="collage" :to="{ name: 'collage', params: { slug: collage.slug } }">
         <div class="collage-image">
             <img :src="`${baseUrl}${collage.archiveImage}`" :alt="collage.title" />
         </div>
 
-        <div class="collage-attr">
-            <h6>{{ collage.title }}</h6>
-            <span>{{ collage.price }} грн</span>
-        </div>
+        <h6>{{ collage.title }}</h6>
+        <span>{{ collage.price }} грн</span>
 
         <div class="collage-btn">
-            <RouterLink :to="{
-                name: 'collage',
-                params: { slug: collage.slug }
-            }">
-                переглянути
-            </RouterLink>
+            <span>переглянути</span>
         </div>
-
-    </div>
+    </RouterLink>
 </template>
 
 <style scoped>
 .collage {
     display: flex;
     flex-direction: column;
+    gap: 2px;
+    cursor: pointer;
 }
 
 .collage-attr {
-    margin-top: 5px;
+    margin-top: 3px;
     display: flex;
     flex-direction: column;
     gap: 2px;
 }
 
-.collage-attr h6 {
+.collage h6 {
     color: #000000;
     font-weight: 800;
     font-size: 9px;
     line-height: 100%;
     text-transform: uppercase;
+    margin-top: 5px;
 }
 
-.collage-attr span {
+.collage span {
+    margin-top: auto;
     color: #000000;
     font-weight: 400;
     font-size: 10px;
@@ -62,10 +57,10 @@ const baseUrl = import.meta.env.BASE_URL
 }
 
 .collage-btn {
-    margin-top: 10px;
+    margin-top: 8px;
 }
 
-.collage-btn a {
+.collage-btn span {
     display: block;
     width: 100%;
     text-align: center;
@@ -74,17 +69,15 @@ const baseUrl = import.meta.env.BASE_URL
     font-weight: 800;
     font-size: 10px;
     line-height: 100%;
-    padding: 4.5px;
+    padding: 5.5px;
 }
 
 .collage-image {
-    flex: 1;
+    display: flex;
+    max-height: 188px;
 }
 
 .collage-image img {
-    display: block;
     width: 100%;
-    height: 100%;
-    max-height: 189px;
 }
 </style>
