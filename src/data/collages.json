@@ -5,7 +5,7 @@
     "title": "Будуй стосунки,\nкачай біцепс",
     "price": 3000,
     "archiveImage": "collages/archive/buduy_stosunky_kachay_bitseps.webp",
-    "detailImage": "collages/detail/buduy-stosunky-kachay-bitseps.png",
+    "detailImage": "collages/detail/buduy-stosunky-kachay-bitseps.webp",
     "imageWidth": "349px",
     "details": {
       "size": "А3 у рамі",
@@ -61,7 +61,7 @@
     "title": "Cheers за захід сонця!",
     "price": 2500,
     "archiveImage": "collages/archive/cheers_za_zakhid_sontsia.webp",
-    "detailImage": "collages/detail/cheers-za-zakhid-sontsia.png",
+    "detailImage": "collages/detail/cheers-za-zakhid-sontsia.webp",
     "imageWidth": "265px",
     "details": {
       "size": "А3 у рамі",
@@ -113,7 +113,7 @@
     "title": "Два квитки \nна останній ряд",
     "price": 2500,
     "archiveImage": "collages/archive/dva_kvitky_na_ostanniy_riad.webp",
-    "detailImage": "collages/detail/dva-kvitky-na-ostanniy-riad.png",
+    "detailImage": "collages/detail/dva-kvitky-na-ostanniy-riad.webp",
     "imageWidth": "308px",
     "details": {
       "size": "А3 у рамі",
@@ -165,7 +165,7 @@
     "title": "Кіт над містом, салат у повітрі",
     "price": 2500,
     "archiveImage": "collages/archive/kit_nad_mistom_salat_u_povitri.webp",
-    "detailImage": "collages/detail/kit-nad-mistom-salat-u-povitri.png",
+    "detailImage": "collages/detail/kit-nad-mistom-salat-u-povitri.webp",
     "imageWidth": "290px",
     "details": {
       "size": "А3 у рамі",
@@ -230,7 +230,7 @@
     "title": "Колообіг",
     "price": 2500,
     "archiveImage": "collages/archive/koloobih.webp",
-    "detailImage": "collages/detail/koloobih.png",
+    "detailImage": "collages/detail/koloobih.webp",
     "imageWidth": "248px",
     "details": {
       "size": "А3 у рамі",
@@ -286,7 +286,7 @@
     "title": "Корпорація монстрів відкрила філіал",
     "price": 2500,
     "archiveImage": "collages/archive/korporatsiya_monstriv_vidkryla_filial.webp",
-    "detailImage": "collages/detail/korporatsiya-monstriv-vidkryla-filial.png",
+    "detailImage": "collages/detail/korporatsiya-monstriv-vidkryla-filial.webp",
     "imageWidth": "234px",
     "details": {
       "size": "А3 у рамі",
@@ -340,7 +340,7 @@
     "title": "Куда пливеш, малий?",
     "price": 3000,
     "archiveImage": "collages/archive/kuda_plivesh_malyi.webp",
-    "detailImage": "collages/detail/kuda-plivesh-malyi.png",
+    "detailImage": "collages/detail/kuda-plivesh-malyi.webp",
     "imageWidth": "286px",
     "details": {
       "size": "А3 у рамі",
@@ -385,7 +385,7 @@
     "title": "Культурний шок",
     "price": 2500,
     "archiveImage": "collages/archive/kulturnyy_shok.webp",
-    "detailImage": "collages/detail/kulturnyy-shok.png",
+    "detailImage": "collages/detail/kulturnyy-shok.webp",
     "imageWidth": "268px",
     "details": {
       "size": "А3 у рамі",
@@ -453,7 +453,7 @@
     "title": "Парковка для рептилій",
     "price": 3000,
     "archiveImage": "collages/archive/parkovka_dlya_reptiliy.webp",
-    "detailImage": "collages/detail/parkovka-dlya-reptiliy.png",
+    "detailImage": "collages/detail/parkovka-dlya-reptiliy.webp",
     "imageWidth": "318px",
     "details": {
       "size": "А3 у рамі",
@@ -522,7 +522,7 @@
     "title": "Парковий дзен",
     "price": 2500,
     "archiveImage": "collages/archive/parkovyy_dzen.webp",
-    "detailImage": "collages/detail/parkovyy-dzen.png",
+    "detailImage": "collages/detail/parkovyy-dzen.webp",
     "imageWidth": "207px",
     "details": {
       "size": "А3 у рамі",
@@ -583,7 +583,7 @@
     "title": "Передоз фосфору",
     "price": 2500,
     "archiveImage": "collages/archive/peredoz_fosforu.webp",
-    "detailImage": "collages/detail/peredoz-fosforu.png",
+    "detailImage": "collages/detail/peredoz-fosforu.webp",
     "imageWidth": "271px",
     "details": {
       "size": "А3 у рамі",
@@ -662,7 +662,7 @@
     "title": "Шо по астралу?",
     "price": 2500,
     "archiveImage": "collages/archive/sho_po_astralu.webp",
-    "detailImage": "collages/detail/sho-po-astralu.png",
+    "detailImage": "collages/detail/sho-po-astralu.webp",
     "imageWidth": "215px",
     "details": {
       "size": "А3 у рамі",
@@ -716,7 +716,7 @@
     "title": "Сонячний удар",
     "price": 2500,
     "archiveImage": "collages/archive/sonyachnyy_udar.webp",
-    "detailImage": "collages/detail/sonyachnyy-udar.png",
+    "detailImage": "collages/detail/sonyachnyy-udar.webp",
     "imageWidth": "269px",
     "details": {
       "size": "А3 у рамі",
@@ -768,7 +768,7 @@
     "title": "Типовий дедлайн",
     "price": 3000,
     "archiveImage": "collages/archive/typovyy_dedlayn.webp",
-    "detailImage": "collages/detail/typovyy-dedlayn.png",
+    "detailImage": "collages/detail/typovyy-dedlayn.webp",
     "imageWidth": "299px",
     "details": {
       "size": "А3 у рамі",

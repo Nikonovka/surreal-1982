@@ -43,7 +43,7 @@ const telegramUrl = computed(() =>
     <main v-if="collage" class="single-page">
         <SingleHeader :prev-slug="prevSlug" :next-slug="nextSlug" />
         <div class="nikonova-logo">
-            <img src="../assets/images/nikonova_black.png" alt="Nikonova" />
+            <img src="../assets/images/nikonova_black.webp" alt="Nikonova" />
         </div>
         <section class="single-content">
             <div class="single-image">
