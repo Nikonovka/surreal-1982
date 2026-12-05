@@ -4,10 +4,7 @@ import collagesData from '../data/collages.json'
 import type { Collage } from '../types/collage'
 
 import SingleHeader from '../components/single/SingleHeader.vue'
-import {
-    generateInstagramUrl,
-    generateInstagramMessage,
-} from '../utils/instagram'
+import { generateTelegramUrl } from '../utils/telegram'
 
 const props = defineProps<{
     slug: string
@@ -56,25 +53,10 @@ watch(
     { immediate: true }
 )
 
-const instagramUrl = computed(() => generateInstagramUrl())
-
-const instagramMessage = computed(() =>
-    collage.value
-        ? generateInstagramMessage(collage.value.title)
-        : ''
+const telegramUrl = computed(() =>
+    collage.value ? generateTelegramUrl(collage.value.title) : ''
 )
 
-async function orderOnInstagram() {
-    if (!instagramMessage.value) return
-
-    try {
-        await navigator.clipboard.writeText(instagramMessage.value)
-        window.open(instagramUrl.value, '_blank', 'noopener,noreferrer')
-    } catch (error) {
-        console.error('Не вдалося скопіювати повідомлення:', error)
-        window.open(instagramUrl.value, '_blank', 'noopener,noreferrer')
-    }
-}
 </script>
 
 <template>
@@ -90,9 +72,9 @@ async function orderOnInstagram() {
             </div>
 
             <div class="single-btn">
-                <button type="button" class="purchase-btn" @click="orderOnInstagram">
-                    замовити
-                </button>
+                <a :href="telegramUrl" target="_blank" rel="noopener noreferrer" class="purchase-btn">
+                    замовити в телеграмі
+                </a>
                 <p>Оригінал, один екземпляр
                     <br>із сертифікатом автентичності
                 </p>
@@ -174,11 +156,10 @@ async function orderOnInstagram() {
     margin-top: 15px;
 }
 
-.single-btn button {
+.single-btn a {
     width: 100%;
     max-width: 159px;
     padding-block: 5.5px;
-    border: none;
     color: #fff;
     background-color: #000;
     font-weight: 800;
