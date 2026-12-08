@@ -12,8 +12,8 @@
       "year": 2026,
       "location": "Дніпровський національний університет імені Олеся Гончара",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -68,8 +68,8 @@
       "year": 2026,
       "location": "Дніпровська набережна",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "А. Маркелов",
+      "publisher": "Видавництво «Планета»"
     },
     "contentBlocks": [
       {
@@ -111,7 +111,7 @@
     "id": 3,
     "slug": "dva-kvitky-na-ostanniy-riad",
     "title": "Два квитки \nна останній ряд",
-    "price": 2500,
+    "price": 3000,
     "archiveImage": "collages/archive/dva_kvitky_na_ostanniy_riad.webp",
     "detailImage": "collages/detail/dva-kvitky-na-ostanniy-riad.webp",
     "imageWidth": "308px",
@@ -120,8 +120,8 @@
       "year": 2026,
       "location": "пам’ятник Тарасу Шевченку, проспект Карла Маркса, Дніпровський планетарій.",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -172,8 +172,8 @@
       "year": 2026,
       "location": "Театральна площа",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -237,8 +237,8 @@
       "year": 2026,
       "location": "готель \"Україна\"",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "А. Маркелов",
+      "publisher": "Видавництво «Планета»"
     },
     "contentBlocks": [
       {
@@ -293,8 +293,8 @@
       "year": 2026,
       "location": "площа Героїв Майдану",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -347,8 +347,8 @@
       "year": 2026,
       "location": "ресторан \"Маяк\"",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -383,7 +383,7 @@
     "id": 8,
     "slug": "kulturnyy-shok",
     "title": "Культурний шок",
-    "price": 2500,
+    "price": 3000,
     "archiveImage": "collages/archive/kulturnyy_shok.webp",
     "detailImage": "collages/detail/kulturnyy-shok.webp",
     "imageWidth": "268px",
@@ -392,8 +392,8 @@
       "year": 2026,
       "location": "Державний театр опери і балету",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -460,8 +460,8 @@
       "year": 2026,
       "location": "історичний музей \nім. Дмитра Яворницького",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -529,8 +529,8 @@
       "year": 2026,
       "location": "Парк ім. Т. Г. Шевченка.",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "А. Маркелов",
+      "publisher": "Видавництво «Планета»"
     },
     "contentBlocks": [
       {
@@ -590,8 +590,8 @@
       "year": 2026,
       "location": "річка Дніпро",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "А. Маркелов",
+      "publisher": "Видавництво «Планета»"
     },
     "contentBlocks": [
       {
@@ -660,7 +660,7 @@
     "id": 12,
     "slug": "sho-po-astralu",
     "title": "Шо по астралу?",
-    "price": 2500,
+    "price": 3000,
     "archiveImage": "collages/archive/sho_po_astralu.webp",
     "detailImage": "collages/detail/sho-po-astralu.webp",
     "imageWidth": "215px",
@@ -669,8 +669,8 @@
       "year": 2026,
       "location": "пам’ятник Тарасу Шевченку, проспект \nДмитра Яворницького, Дніпровський планетарій.",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -723,8 +723,8 @@
       "year": 2026,
       "location": "житловий масив Сонячний",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {
@@ -775,8 +775,8 @@
       "year": 2026,
       "location": "площа Героїв Майдану",
       "source": "листівка «Дніпропетровськ», 1982 р.",
-      "photoCredit": "Ім'я автора",
-      "publisher": "Назва видавництва"
+      "photoCredit": "В. О. Моруженко",
+      "publisher": "Видавництво «Мистецтво»"
     },
     "contentBlocks": [
       {

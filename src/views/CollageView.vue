@@ -96,10 +96,7 @@ const telegramUrl = computed(() =>
                     <p v-if="collage.details.source">
                         *{{ collage.details.source }}<br>
                         <template v-if="collage.details.photoCredit">
-                            Фото: {{ collage.details.photoCredit }}.
-                        </template>
-                        <template v-if="collage.details.publisher">
-                            Видавництво: {{ collage.details.publisher }}
+                            Фото: {{ collage.details.photoCredit }}. {{ collage.details.publisher }}
                         </template>
                     </p>
                 </div>
